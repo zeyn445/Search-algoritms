@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="kursovayaistr.vcxproj" Id="aa31808f-9337-4696-b922-f8bd6c7a4b92" />
+</Solution>
